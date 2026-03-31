@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="Forms\frmDatPhong.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\frmDichVu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\frmHoaDon.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\frmKhachHang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\frmLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\frmMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\frmNhanPhong.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\frmNhanVien.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\frmPhong.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\frmTaiKhoan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\frmTraPhong.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\Nhom_DanhMuc\frmChiTietDatPhong.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\Nhom_DanhMuc\frmChiTietHoaDon.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\Nhom_DanhMuc\frmChucVu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\Nhom_DanhMuc\frmKhuyenMai.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\Nhom_DanhMuc\frmLoaiKhachHang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\Nhom_DanhMuc\frmLoaiPhong.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\Nhom_DanhMuc\frmSuDungDichVu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\Nhom_DanhMuc\frmTang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UserControls\UserControl1.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

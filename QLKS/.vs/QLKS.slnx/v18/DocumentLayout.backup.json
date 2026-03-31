@@ -1,0 +1,493 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\QLKS\\QLKS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|e:\\qlks\\qlks\\qlks\\forms\\frmhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|solutionrelative:qlks\\forms\\frmhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|E:\\QLKS\\QLKS\\qlks\\forms\\frmhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|solutionrelative:qlks\\forms\\frmhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|e:\\qlks\\qlks\\qlks\\services\\nhom_hoadon\\khuyenmaiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|solutionrelative:qlks\\services\\nhom_hoadon\\khuyenmaiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|e:\\qlks\\qlks\\qlks\\forms\\frmnhanphong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|solutionrelative:qlks\\forms\\frmnhanphong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|e:\\qlks\\qlks\\qlks\\services\\nhom_hoadon\\hoadonservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|solutionrelative:qlks\\services\\nhom_hoadon\\hoadonservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|e:\\qlks\\qlks\\qlks\\data\\entity\\nhom_check-in-out\\nhanphong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|solutionrelative:qlks\\data\\entity\\nhom_check-in-out\\nhanphong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|e:\\qlks\\qlks\\qlks\\data\\entity\\nhom_hoadon\\hoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|solutionrelative:qlks\\data\\entity\\nhom_hoadon\\hoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|E:\\QLKS\\QLKS\\qlks\\forms\\frmnhanphong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|solutionrelative:qlks\\forms\\frmnhanphong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|e:\\qlks\\qlks\\qlks\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|solutionrelative:qlks\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|e:\\qlks\\qlks\\qlks\\data\\enums\\trangthaihoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|solutionrelative:qlks\\data\\enums\\trangthaihoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|e:\\qlks\\qlks\\qlks\\data\\entity\\nhom_hoadon\\khuyenmai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|solutionrelative:qlks\\data\\entity\\nhom_hoadon\\khuyenmai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|E:\\QLKS\\QLKS\\qlks\\forms\\nhom_danhmuc\\frmchitiethoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|solutionrelative:qlks\\forms\\nhom_danhmuc\\frmchitiethoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|e:\\qlks\\qlks\\qlks\\forms\\nhom_danhmuc\\frmchitiethoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|solutionrelative:qlks\\forms\\nhom_danhmuc\\frmchitiethoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|e:\\qlks\\qlks\\qlks\\services\\nhom_hoadon\\chitiethoadonservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|solutionrelative:qlks\\services\\nhom_hoadon\\chitiethoadonservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|e:\\qlks\\qlks\\qlks\\forms\\nhom_danhmuc\\frmtang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|solutionrelative:qlks\\forms\\nhom_danhmuc\\frmtang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|E:\\QLKS\\QLKS\\qlks\\forms\\nhom_danhmuc\\frmchitietdatphong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|solutionrelative:qlks\\forms\\nhom_danhmuc\\frmchitietdatphong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|e:\\qlks\\qlks\\qlks\\forms\\nhom_danhmuc\\frmloaiphong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|solutionrelative:qlks\\forms\\nhom_danhmuc\\frmloaiphong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|e:\\qlks\\qlks\\qlks\\data\\entity\\nhom_hoadon\\chitiethoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|solutionrelative:qlks\\data\\entity\\nhom_hoadon\\chitiethoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|e:\\qlks\\qlks\\qlks\\data\\entity\\nhom_datphong\\chitietdatphong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|solutionrelative:qlks\\data\\entity\\nhom_datphong\\chitietdatphong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|e:\\qlks\\qlks\\qlks\\forms\\frmtraphong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|solutionrelative:qlks\\forms\\frmtraphong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|E:\\QLKS\\QLKS\\qlks\\forms\\frmtraphong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|solutionrelative:qlks\\forms\\frmtraphong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|E:\\QLKS\\QLKS\\qlks\\forms\\frmdatphong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|solutionrelative:qlks\\forms\\frmdatphong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|e:\\qlks\\qlks\\qlks\\data\\entity\\nhom_check-in-out\\traphong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|solutionrelative:qlks\\data\\entity\\nhom_check-in-out\\traphong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|e:\\qlks\\qlks\\qlks\\data\\entity\\nhom_datphong\\datphong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|solutionrelative:qlks\\data\\entity\\nhom_datphong\\datphong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|e:\\qlks\\qlks\\qlks\\services\\nhom_datphong\\datphongservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|solutionrelative:qlks\\services\\nhom_datphong\\datphongservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|e:\\qlks\\qlks\\qlks\\forms\\nhom_danhmuc\\frmsudungdichvu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58B43800-A98C-CC26-8443-AEC0F8900A31}|QLKS\\QLKS.csproj|solutionrelative:qlks\\forms\\nhom_danhmuc\\frmsudungdichvu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 31,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "KhuyenMaiService.cs",
+              "DocumentMoniker": "E:\\QLKS\\QLKS\\QLKS\\Services\\Nhom_HoaDon\\KhuyenMaiService.cs",
+              "RelativeDocumentMoniker": "QLKS\\Services\\Nhom_HoaDon\\KhuyenMaiService.cs",
+              "ToolTip": "E:\\QLKS\\QLKS\\QLKS\\Services\\Nhom_HoaDon\\KhuyenMaiService.cs",
+              "RelativeToolTip": "QLKS\\Services\\Nhom_HoaDon\\KhuyenMaiService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAIwC8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T14:54:32.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HoaDonService.cs",
+              "DocumentMoniker": "E:\\QLKS\\QLKS\\QLKS\\Services\\Nhom_HoaDon\\HoaDonService.cs",
+              "RelativeDocumentMoniker": "QLKS\\Services\\Nhom_HoaDon\\HoaDonService.cs",
+              "ToolTip": "E:\\QLKS\\QLKS\\QLKS\\Services\\Nhom_HoaDon\\HoaDonService.cs",
+              "RelativeToolTip": "QLKS\\Services\\Nhom_HoaDon\\HoaDonService.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAiwHEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T14:28:56.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TrangThaiHoaDon.cs",
+              "DocumentMoniker": "E:\\QLKS\\QLKS\\QLKS\\Data\\Enums\\TrangThaiHoaDon.cs",
+              "RelativeDocumentMoniker": "QLKS\\Data\\Enums\\TrangThaiHoaDon.cs",
+              "ToolTip": "E:\\QLKS\\QLKS\\QLKS\\Data\\Enums\\TrangThaiHoaDon.cs",
+              "RelativeToolTip": "QLKS\\Data\\Enums\\TrangThaiHoaDon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T14:09:24.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "KhuyenMai.cs",
+              "DocumentMoniker": "E:\\QLKS\\QLKS\\QLKS\\Data\\Entity\\Nhom_HoaDon\\KhuyenMai.cs",
+              "RelativeDocumentMoniker": "QLKS\\Data\\Entity\\Nhom_HoaDon\\KhuyenMai.cs",
+              "ToolTip": "E:\\QLKS\\QLKS\\QLKS\\Data\\Entity\\Nhom_HoaDon\\KhuyenMai.cs",
+              "RelativeToolTip": "QLKS\\Data\\Entity\\Nhom_HoaDon\\KhuyenMai.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T13:58:06.297Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\QLKS\\QLKS\\QLKS\\Program.cs",
+              "RelativeDocumentMoniker": "QLKS\\Program.cs",
+              "ToolTip": "E:\\QLKS\\QLKS\\QLKS\\Program.cs",
+              "RelativeToolTip": "QLKS\\Program.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAADwvxAAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T13:47:22.758Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ChiTietHoaDonService.cs",
+              "DocumentMoniker": "E:\\QLKS\\QLKS\\QLKS\\Services\\Nhom_HoaDon\\ChiTietHoaDonService.cs",
+              "RelativeDocumentMoniker": "QLKS\\Services\\Nhom_HoaDon\\ChiTietHoaDonService.cs",
+              "ToolTip": "E:\\QLKS\\QLKS\\QLKS\\Services\\Nhom_HoaDon\\ChiTietHoaDonService.cs",
+              "RelativeToolTip": "QLKS\\Services\\Nhom_HoaDon\\ChiTietHoaDonService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB0AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T13:27:37.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "frmTang.cs [Design]",
+              "DocumentMoniker": "E:\\QLKS\\QLKS\\QLKS\\Forms\\Nhom_DanhMuc\\frmTang.cs",
+              "RelativeDocumentMoniker": "QLKS\\Forms\\Nhom_DanhMuc\\frmTang.cs",
+              "ToolTip": "E:\\QLKS\\QLKS\\QLKS\\Forms\\Nhom_DanhMuc\\frmTang.cs [Design]",
+              "RelativeToolTip": "QLKS\\Forms\\Nhom_DanhMuc\\frmTang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T13:22:12.398Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "frmLoaiPhong.cs [Design]",
+              "DocumentMoniker": "E:\\QLKS\\QLKS\\QLKS\\Forms\\Nhom_DanhMuc\\frmLoaiPhong.cs",
+              "RelativeDocumentMoniker": "QLKS\\Forms\\Nhom_DanhMuc\\frmLoaiPhong.cs",
+              "ToolTip": "E:\\QLKS\\QLKS\\QLKS\\Forms\\Nhom_DanhMuc\\frmLoaiPhong.cs [Design]",
+              "RelativeToolTip": "QLKS\\Forms\\Nhom_DanhMuc\\frmLoaiPhong.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T13:22:09.057Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HoaDon.cs",
+              "DocumentMoniker": "E:\\QLKS\\QLKS\\QLKS\\Data\\Entity\\Nhom_HoaDon\\HoaDon.cs",
+              "RelativeDocumentMoniker": "QLKS\\Data\\Entity\\Nhom_HoaDon\\HoaDon.cs",
+              "ToolTip": "E:\\QLKS\\QLKS\\QLKS\\Data\\Entity\\Nhom_HoaDon\\HoaDon.cs",
+              "RelativeToolTip": "QLKS\\Data\\Entity\\Nhom_HoaDon\\HoaDon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T10:29:52.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ChiTietHoaDon.cs",
+              "DocumentMoniker": "E:\\QLKS\\QLKS\\QLKS\\Data\\Entity\\Nhom_HoaDon\\ChiTietHoaDon.cs",
+              "RelativeDocumentMoniker": "QLKS\\Data\\Entity\\Nhom_HoaDon\\ChiTietHoaDon.cs",
+              "ToolTip": "E:\\QLKS\\QLKS\\QLKS\\Data\\Entity\\Nhom_HoaDon\\ChiTietHoaDon.cs",
+              "RelativeToolTip": "QLKS\\Data\\Entity\\Nhom_HoaDon\\ChiTietHoaDon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T10:29:26.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "frmChiTietHoaDon.cs",
+              "DocumentMoniker": "E:\\QLKS\\QLKS\\QLKS\\Forms\\Nhom_DanhMuc\\frmChiTietHoaDon.cs",
+              "RelativeDocumentMoniker": "QLKS\\Forms\\Nhom_DanhMuc\\frmChiTietHoaDon.cs",
+              "ToolTip": "E:\\QLKS\\QLKS\\QLKS\\Forms\\Nhom_DanhMuc\\frmChiTietHoaDon.cs",
+              "RelativeToolTip": "QLKS\\Forms\\Nhom_DanhMuc\\frmChiTietHoaDon.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAqwB4AAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T10:29:08.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmNhanPhong.cs",
+              "DocumentMoniker": "E:\\QLKS\\QLKS\\QLKS\\Forms\\frmNhanPhong.cs",
+              "RelativeDocumentMoniker": "QLKS\\Forms\\frmNhanPhong.cs",
+              "ToolTip": "E:\\QLKS\\QLKS\\QLKS\\Forms\\frmNhanPhong.cs",
+              "RelativeToolTip": "QLKS\\Forms\\frmNhanPhong.cs",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAwwEQAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T10:01:03.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "NhanPhong.cs",
+              "DocumentMoniker": "E:\\QLKS\\QLKS\\QLKS\\Data\\Entity\\Nhom_Check-In-Out\\NhanPhong.cs",
+              "RelativeDocumentMoniker": "QLKS\\Data\\Entity\\Nhom_Check-In-Out\\NhanPhong.cs",
+              "ToolTip": "E:\\QLKS\\QLKS\\QLKS\\Data\\Entity\\Nhom_Check-In-Out\\NhanPhong.cs",
+              "RelativeToolTip": "QLKS\\Data\\Entity\\Nhom_Check-In-Out\\NhanPhong.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T09:58:49.967Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "TraPhong.cs",
+              "DocumentMoniker": "E:\\QLKS\\QLKS\\QLKS\\Data\\Entity\\Nhom_Check-In-Out\\TraPhong.cs",
+              "RelativeDocumentMoniker": "QLKS\\Data\\Entity\\Nhom_Check-In-Out\\TraPhong.cs",
+              "ToolTip": "E:\\QLKS\\QLKS\\QLKS\\Data\\Entity\\Nhom_Check-In-Out\\TraPhong.cs",
+              "RelativeToolTip": "QLKS\\Data\\Entity\\Nhom_Check-In-Out\\TraPhong.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T09:58:48.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ChiTietDatPhong.cs",
+              "DocumentMoniker": "E:\\QLKS\\QLKS\\QLKS\\Data\\Entity\\Nhom_DatPhong\\ChiTietDatPhong.cs",
+              "RelativeDocumentMoniker": "QLKS\\Data\\Entity\\Nhom_DatPhong\\ChiTietDatPhong.cs",
+              "ToolTip": "E:\\QLKS\\QLKS\\QLKS\\Data\\Entity\\Nhom_DatPhong\\ChiTietDatPhong.cs",
+              "RelativeToolTip": "QLKS\\Data\\Entity\\Nhom_DatPhong\\ChiTietDatPhong.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T09:58:42.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "DatPhong.cs",
+              "DocumentMoniker": "E:\\QLKS\\QLKS\\QLKS\\Data\\Entity\\Nhom_DatPhong\\DatPhong.cs",
+              "RelativeDocumentMoniker": "QLKS\\Data\\Entity\\Nhom_DatPhong\\DatPhong.cs",
+              "ToolTip": "E:\\QLKS\\QLKS\\QLKS\\Data\\Entity\\Nhom_DatPhong\\DatPhong.cs",
+              "RelativeToolTip": "QLKS\\Data\\Entity\\Nhom_DatPhong\\DatPhong.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T09:58:39.39Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "frmDatPhong.cs [Design]",
+              "DocumentMoniker": "E:\\QLKS\\QLKS\\QLKS\\Forms\\frmDatPhong.cs",
+              "RelativeDocumentMoniker": "QLKS\\Forms\\frmDatPhong.cs",
+              "ToolTip": "E:\\QLKS\\QLKS\\QLKS\\Forms\\frmDatPhong.cs [Design]",
+              "RelativeToolTip": "QLKS\\Forms\\frmDatPhong.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T09:58:08.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "DatPhongService.cs",
+              "DocumentMoniker": "E:\\QLKS\\QLKS\\QLKS\\Services\\Nhom_DatPhong\\DatPhongService.cs",
+              "RelativeDocumentMoniker": "QLKS\\Services\\Nhom_DatPhong\\DatPhongService.cs",
+              "ToolTip": "E:\\QLKS\\QLKS\\QLKS\\Services\\Nhom_DatPhong\\DatPhongService.cs",
+              "RelativeToolTip": "QLKS\\Services\\Nhom_DatPhong\\DatPhongService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T09:57:54.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "frmTraPhong.cs",
+              "DocumentMoniker": "E:\\QLKS\\QLKS\\QLKS\\Forms\\frmTraPhong.cs",
+              "RelativeDocumentMoniker": "QLKS\\Forms\\frmTraPhong.cs",
+              "ToolTip": "E:\\QLKS\\QLKS\\QLKS\\Forms\\frmTraPhong.cs",
+              "RelativeToolTip": "QLKS\\Forms\\frmTraPhong.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAQwDoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T09:49:01.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "frmTraPhong.cs [Design]",
+              "DocumentMoniker": "E:\\QLKS\\QLKS\\QLKS\\Forms\\frmTraPhong.cs",
+              "RelativeDocumentMoniker": "QLKS\\Forms\\frmTraPhong.cs",
+              "ToolTip": "E:\\QLKS\\QLKS\\QLKS\\Forms\\frmTraPhong.cs [Design]",
+              "RelativeToolTip": "QLKS\\Forms\\frmTraPhong.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T09:48:54.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "frmChiTietHoaDon.cs [Design]",
+              "DocumentMoniker": "E:\\QLKS\\QLKS\\QLKS\\Forms\\Nhom_DanhMuc\\frmChiTietHoaDon.cs",
+              "RelativeDocumentMoniker": "QLKS\\Forms\\Nhom_DanhMuc\\frmChiTietHoaDon.cs",
+              "ToolTip": "E:\\QLKS\\QLKS\\QLKS\\Forms\\Nhom_DanhMuc\\frmChiTietHoaDon.cs [Design]",
+              "RelativeToolTip": "QLKS\\Forms\\Nhom_DanhMuc\\frmChiTietHoaDon.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T09:41:49.639Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "frmChiTietDatPhong.cs [Design]",
+              "DocumentMoniker": "E:\\QLKS\\QLKS\\QLKS\\Forms\\Nhom_DanhMuc\\frmChiTietDatPhong.cs",
+              "RelativeDocumentMoniker": "QLKS\\Forms\\Nhom_DanhMuc\\frmChiTietDatPhong.cs",
+              "ToolTip": "E:\\QLKS\\QLKS\\QLKS\\Forms\\Nhom_DanhMuc\\frmChiTietDatPhong.cs [Design]",
+              "RelativeToolTip": "QLKS\\Forms\\Nhom_DanhMuc\\frmChiTietDatPhong.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T09:41:07.086Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmHoaDon.cs",
+              "DocumentMoniker": "E:\\QLKS\\QLKS\\QLKS\\Forms\\frmHoaDon.cs",
+              "RelativeDocumentMoniker": "QLKS\\Forms\\frmHoaDon.cs",
+              "ToolTip": "E:\\QLKS\\QLKS\\QLKS\\Forms\\frmHoaDon.cs",
+              "RelativeToolTip": "QLKS\\Forms\\frmHoaDon.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAqwF4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T09:36:50.11Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmHoaDon.cs [Design]",
+              "DocumentMoniker": "E:\\QLKS\\QLKS\\QLKS\\Forms\\frmHoaDon.cs",
+              "RelativeDocumentMoniker": "QLKS\\Forms\\frmHoaDon.cs",
+              "ToolTip": "E:\\QLKS\\QLKS\\QLKS\\Forms\\frmHoaDon.cs [Design]",
+              "RelativeToolTip": "QLKS\\Forms\\frmHoaDon.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T09:36:48.568Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmNhanPhong.cs [Design]",
+              "DocumentMoniker": "E:\\QLKS\\QLKS\\QLKS\\Forms\\frmNhanPhong.cs",
+              "RelativeDocumentMoniker": "QLKS\\Forms\\frmNhanPhong.cs",
+              "ToolTip": "E:\\QLKS\\QLKS\\QLKS\\Forms\\frmNhanPhong.cs [Design]",
+              "RelativeToolTip": "QLKS\\Forms\\frmNhanPhong.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T09:36:39.927Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "frmSuDungDichVu.cs",
+              "DocumentMoniker": "E:\\QLKS\\QLKS\\QLKS\\Forms\\Nhom_DanhMuc\\frmSuDungDichVu.cs",
+              "RelativeDocumentMoniker": "QLKS\\Forms\\Nhom_DanhMuc\\frmSuDungDichVu.cs",
+              "ToolTip": "E:\\QLKS\\QLKS\\QLKS\\Forms\\Nhom_DanhMuc\\frmSuDungDichVu.cs",
+              "RelativeToolTip": "QLKS\\Forms\\Nhom_DanhMuc\\frmSuDungDichVu.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAgwEcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T09:36:21.041Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1091,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

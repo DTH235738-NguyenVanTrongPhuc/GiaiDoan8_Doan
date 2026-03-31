@@ -1,0 +1,34 @@
+{
+  "ShowEmptyProjects": false,
+  "SelectedGroups": [
+    "E:\\QLKS\\QLKS\\QLKS\\Forms\\frmNhanVien.resx",
+    "E:\\QLKS\\QLKS\\QLKS\\Properties\\Resources.resx",
+    "E:\\QLKS\\QLKS\\QLKS\\Forms\\Nhom_DanhMuc\\frmChucVu.resx",
+    "E:\\QLKS\\QLKS\\QLKS\\Forms\\Nhom_DanhMuc\\frmLoaiKhachHang.resx",
+    "E:\\QLKS\\QLKS\\QLKS\\Forms\\Nhom_DanhMuc\\frmLoaiPhong.resx",
+    "E:\\QLKS\\QLKS\\QLKS\\UserControls\\UserControl1.resx",
+    "E:\\QLKS\\QLKS\\QLKS\\Forms\\Nhom_DanhMuc\\frmTang.resx",
+    "E:\\QLKS\\QLKS\\QLKS\\Forms\\frmTaiKhoan.resx",
+    "E:\\QLKS\\QLKS\\QLKS\\Forms\\frmHoaDon.resx",
+    "E:\\QLKS\\QLKS\\QLKS\\Forms\\frmDichVu.resx",
+    "E:\\QLKS\\QLKS\\QLKS\\Forms\\frmLogin.resx",
+    "E:\\QLKS\\QLKS\\QLKS\\Forms\\frmPhong.resx",
+    "E:\\QLKS\\QLKS\\QLKS\\Forms\\frmMain.resx",
+    "E:\\QLKS\\QLKS\\QLKS\\Forms\\frmDatPhong.resx",
+    "E:\\QLKS\\QLKS\\QLKS\\Forms\\frmKhachHang.resx"
+  ],
+  "ExpandedProjects": [],
+  "EnableSpellChecker": true,
+  "ColumnOrder": [
+    "name",
+    "type",
+    "neutral-value",
+    "neutral-comment",
+    "file-path",
+    "file-name"
+  ],
+  "VisibleColumnKeys": [
+    "name",
+    "neutral-value"
+  ]
+}
